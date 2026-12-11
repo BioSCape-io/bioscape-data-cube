@@ -1,0 +1,22 @@
+name: bioscape-cube
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - earthaccess>=0.9
+  - xarray>=2024.6
+  - rioxarray
+  - rasterio
+  - dask
+  - distributed
+  - zarr>=2.17,<3
+  - s3fs
+  - h5netcdf
+  - h5py
+  - geopandas
+  - pyarrow
+  - shapely
+  - matplotlib
+  - folium
+  - mapclassify
+  - jupyterlab

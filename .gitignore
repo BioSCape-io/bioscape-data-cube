@@ -1,0 +1,5 @@
+*.zarr/
+notebooks/work/
+.ipynb_checkpoints/
+__pycache__/
+.netrc
