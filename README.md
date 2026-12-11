@@ -97,6 +97,37 @@ whole peninsula.
 | NDVI vs RH95 | Spearman r = 0.53 |
 | Plot extraction | 4 plots inside the test box |
 
+## Example visualizations (`notebooks/visualize_cube_examples.ipynb`)
+
+Twelve examples for the Silvermine/Noordhoek test box, each saved to `docs/figures/`. Run the
+build notebook first (with `TEST_RUN = True`), then this one. Vegetation plots and soundscape
+recorders are drawn on every map with the same numbers as the cube figure.
+
+| # | Figure | What it shows |
+|---|--------|---------------|
+| 1 | `01_site_spectra.png` | Reflectance spectrum at each plot and recorder |
+| 2 | `02_site_fingerprints.png` | Every 2-D layer at every site, clustered |
+| 3 | `03_lidar_profiles.png` | RH25 to RH100 canopy profile at each site |
+| 4 | `04_map_atlas.png` | Small map of every 2-D layer |
+| 5 | `05_false_colour.png` | True colour, colour infrared, SWIR and a trait composite |
+| 6 | `06_spectral_diversity.png` | PCA of brightness-normalised spectra and 45 m spectral diversity |
+| 7 | `07_correlation_matrix.png` | Spearman correlations between all layers |
+| 8 | `08_structure_vs_chemistry.png` | Canopy height against LMA and nitrogen |
+| 9 | `09_trait_uncertainty.png` | Trait coefficient of variation and range-mask flags |
+| 10 | `10_plot_to_pixel.png` | Field plot cover and height against the cube pixels |
+| 11 | `11_soundscape_habitat.png` | Cube values at recorders, grouped by veld age |
+| 12 | `12_wavelength_sweep.gif` | Animation through the good bands |
+
+![Spectra at each site](docs/figures/01_site_spectra.png)
+![False-colour composites](docs/figures/05_false_colour.png)
+![Spectral diversity](docs/figures/06_spectral_diversity.png)
+![Structure vs chemistry](docs/figures/08_structure_vs_chemistry.png)
+![Wavelength sweep](docs/figures/12_wavelength_sweep.gif)
+
+Notes: LVIS `ZH` and `ZT` are elevations, not canopy height; use `RH95` or `RH100` for height.
+Trait values are PLSR estimates from ORNL DAAC 2521; check its user guide for units before
+quoting them.
+
 ## Known issues
 
 * **Run time:** reflectance reads dominate. At the tested rate the 23 Peninsula reflectance
