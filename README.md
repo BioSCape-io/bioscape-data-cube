@@ -57,8 +57,8 @@ jupyter lab notebooks/build_cape_peninsula_cube.ipynb
 
 ## Workflow (`notebooks/build_cape_peninsula_cube.ipynb`)
 
-Start with `TEST_RUN = True` (the default). It builds a 4 × 4 km box around Table Mountain
-into `/tmp` with every layer (all 425 bands and all 31 trait layers) in about 10 minutes. Set it to `False` for the
+Start with `TEST_RUN = True` (the default). It builds a 4 × 4 km box over Silvermine and Noordhoek (4 vegetation plots, about 18 soundscape recorders)
+into `notebooks/work_test/` with every layer (all 425 bands and all 31 trait layers) in about 10 minutes. Set it to `False` for the
 whole peninsula.
 
 1. **Configure:** extent, output location, product list, trait list and chunk sizes.
