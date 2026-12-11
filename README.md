@@ -13,6 +13,13 @@ BioSCape L3 5 m grid. The cube stacks:
 
 Sidecar tables (GeoParquet) hold cube values extracted at the BioSCape vegetation plots.
 
+![The 5 m data cube over the Silvermine/Noordhoek test box](docs/figures/00_data_cube.png)
+
+*The test-box cube: AVIRIS-NG true colour on top, and down the sides one section per data type
+(reflectance, fractional cover, LVIS structure, foliar traits). Pins mark the BioSCape vegetation
+plots and BioSoundSCape recorders; the panel on the right shows the cube column under each one.*
+
+
 ## Extent and grid
 
 * **Area of interest:** Cape Peninsula only, from Signal Hill to Cape Point, about
@@ -82,7 +89,7 @@ whole peninsula.
    written to `plots_cube_values.parquet`.
 10. **3-D cube figure:** true colour on top, with a labelled section per data type
     (reflectance, fractional cover, lidar structure, traits) down the sides, saved as
-    `cube_figure.png`.
+    `docs/figures/00_data_cube.png`.
 
 ### Test run results (SMCE hub, December 2026)
 
